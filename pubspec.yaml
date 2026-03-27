@@ -1,5 +1,5 @@
 name: acacia
-description: "A new Flutter project."
+description: "acacia for fragrances"
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
@@ -58,10 +58,10 @@ dependencies:
 #  firebase
   firebase_core: 3.13.0
   cloud_firestore: 5.6.7
+  cloud_firestore_odm: ^1.0.0-dev.88
   firebase_crashlytics: 4.3.5
   firebase_analytics: 11.4.5
   firebase_auth: 5.5.3
-  firebase_storage: 12.4.5
 #  firebase_remote_config:
 #  firebase_messaging: 14.0.7
 
@@ -77,8 +77,6 @@ dependencies:
   hive: ^2.2.3
   hive_flutter: ^1.1.0
   flutter_secure_storage: ^9.2.4
-  # caching
-#  cached_network_image: ^3.4.1
 
   # for ios
   app_tracking_transparency: ^2.0.6+1
@@ -89,6 +87,8 @@ dependencies:
 
 
   cupertino_icons: ^1.0.8
+  file_picker: ^10.3.1
+
 
 
 
@@ -176,5 +176,14 @@ flutter:
 
   assets:
     - assets/fonts/fustat/
+    - assets/fonts/caesar_dressing/
     - assets/translations/
+    - assets/icons/
+    - assets/icons/pharaohs/
+    - assets/images/logo/
+    - assets/animation/lottie/
+    - assets/
+    - assets/fonts/
+    - assets/images/
+    - assets/animation/
 

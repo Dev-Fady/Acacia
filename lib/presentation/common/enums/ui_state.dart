@@ -1,4 +1,4 @@
-import 'package:acacia/presentation/widgets/animation/lottie_animation/loading_indicator.dart';
+import 'package:acacia/presentation/ui/animation/lottie_animation/loading_indicator.dart';
 import 'package:flutter/material.dart';
 
 enum UiState { initial, loading, succeed, failed }
@@ -73,12 +73,13 @@ extension UiStateX on UiState {
       case UiState.loading:
         if (loading != null) return loading();
         return Stack(
+          alignment: Alignment.center,
           children: [
             orElse(),
             Positioned.fill(
               child: Container(
-                color: Colors.white.withOpacity(
-                  0.75,
+                color: Colors.white.withValues(
+                  alpha: 0.75,
                 ), // Semi-transparent overlay.
               ),
             ),

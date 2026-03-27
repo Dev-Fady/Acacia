@@ -50,6 +50,7 @@ Future<Widget> initMain(AppConfig child) async {
 
   // ErrorWidget.builder = (error) => NotFoundPage(error: error);
   //
+
   await DIModulesManger.prepareAppModule();
   //
   // AppNotificationService.initNotification();
@@ -78,12 +79,9 @@ Future<Widget> initMain(AppConfig child) async {
     ],
     path: LocalizationManager.assetsPath,
     startLocale: LocalizationManager.getLangLocal(
-      //TOdo
       AppConstants.defaultLang.getLangWithCountry(),
     ),
     fallbackLocale: LocalizationManager.englishLocal,
     child: child,
   );
-
-  return child;
 }
